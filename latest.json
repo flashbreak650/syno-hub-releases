@@ -1,12 +1,12 @@
 {
-  "tag_name": "v1.0.53",
-  "versionCode": 53,
-  "versionName": "1.0.53",
-  "apkUrl": "https://github.com/flashbreak650/syno-hub-releases/releases/download/v1.0.53/Syno-Hub.apk",
-  "apkSizeBytes": 11788657,
-  "adminApkUrl": "https://github.com/flashbreak650/syno-hub-releases/releases/download/v1.0.53/Syno-Admin.apk",
-  "adminApkSizeBytes": 11788661,
-  "publishedAt": "2026-12-03T06:59:17Z",
-  "html_url": "https://github.com/flashbreak650/syno-hub-releases/releases/tag/v1.0.53",
-  "body": "Syno Hub (Public App) & Syno Admin (Admin Panel App) (v1.0.53). Both install separately and sync with the same database."
+  "tag_name": "v1.0.54",
+  "versionCode": 54,
+  "versionName": "1.0.54",
+  "apkUrl": "https://github.com/flashbreak650/syno-hub-releases/releases/download/v1.0.54/Syno-Hub.apk",
+  "apkSizeBytes": 11788689,
+  "adminApkUrl": "https://github.com/flashbreak650/syno-hub-releases/releases/download/v1.0.54/Syno-Admin.apk",
+  "adminApkSizeBytes": 11788689,
+  "publishedAt": "2026-12-03T09:06:31Z",
+  "html_url": "https://github.com/flashbreak650/syno-hub-releases/releases/tag/v1.0.54",
+  "body": "Syno Hub (Public App) & Syno Admin (Admin Panel App) (v1.0.54). Both install separately and sync with the same database."
 }
