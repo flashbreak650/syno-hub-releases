@@ -1,14 +1,14 @@
 {
-  "tag_name": "v1.0.86",
-  "versionCode": 86,
-  "versionName": "1.0.86",
+  "tag_name": "v1.0.87",
+  "versionCode": 87,
+  "versionName": "1.0.87",
   "packageName": "com.synohub.app",
   "adminPackageName": "com.synohub.admin",
-  "apkUrl": "https://github.com/flashbreak650/syno-hub-releases/releases/download/v1.0.86/Syno-Hub.apk",
-  "apkSizeBytes": 17623110,
-  "adminApkUrl": "https://github.com/flashbreak650/syno-hub-releases/releases/download/v1.0.86/Syno-Admin.apk",
-  "adminApkSizeBytes": 17623106,
-  "publishedAt": "2026-12-10T17:20:40Z",
-  "html_url": "https://github.com/flashbreak650/syno-hub-releases/releases/tag/v1.0.86",
-  "body": "Syno Hub (v1.0.86) unified Android APK (with built-in Admin Panel) & Syno Admin (v1.0.86) APK."
+  "apkUrl": "https://github.com/flashbreak650/syno-hub-releases/releases/download/v1.0.87/Syno-Hub.apk",
+  "apkSizeBytes": 17626330,
+  "adminApkUrl": "https://github.com/flashbreak650/syno-hub-releases/releases/download/v1.0.87/Syno-Admin.apk",
+  "adminApkSizeBytes": 17626326,
+  "publishedAt": "2026-12-11T09:16:53Z",
+  "html_url": "https://github.com/flashbreak650/syno-hub-releases/releases/tag/v1.0.87",
+  "body": "Syno Hub (v1.0.87) unified Android APK (with built-in Admin Panel) & Syno Admin (v1.0.87) APK."
 }
